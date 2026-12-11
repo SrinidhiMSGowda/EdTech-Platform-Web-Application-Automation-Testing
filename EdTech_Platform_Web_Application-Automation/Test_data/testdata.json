@@ -1,0 +1,18 @@
+{
+
+  "url": "https://www.guvi.in/",
+  "browser": "chrome",
+  "tester": "Shrinidhi MS",
+
+  "valid_login": {
+    "name": "Shrinidhi MS",
+    "email": "shrinidhi.ms@example.com",
+    "password": "Shrinidhi@2026"
+  },
+  "invalid_login": {
+    "name": "Shrinidhi MS",
+    "email": "invalid_user@example.com",
+    "password": "WrongPassword123"
+  }
+
+}
